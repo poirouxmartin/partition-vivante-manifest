@@ -1,0 +1,1 @@
+# partition-vivante-manifest
