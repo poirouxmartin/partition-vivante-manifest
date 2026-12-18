@@ -1,13 +1,13 @@
 {
-  "version_code": 3,
-  "versionCode": 3,
-  "version_name": "1.2",
-  "versionName": "1.2",
-  "apk_url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/v1.2/Partition-vivante-v1-2.apk",
-  "apkUrl": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/v1.2/Partition-vivante-v1-2.apk",
+  "version_code": 4,
+  "versionCode": 4,
+  "version_name": "1.3",
+  "versionName": "1.3",
+  "apk_url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/v1.3/Partition-vivante-v1-3.apk",
+  "apkUrl": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/v1.3/Partition-vivante-v1-3.apk",
   "apk_size": 46564076,
   "apkSize": 46564076,
-  "apk_sha256": "ad3d3abf4fc34feeb17d3e3c10733bedc01680c597f410f261cf38690142ea0d",
-  "apkSha256": "ad3d3abf4fc34feeb17d3e3c10733bedc01680c597f410f261cf38690142ea0d",
-  "notes": "17 pièces dont 3 essais théoriques : montées chromatiques bouclées à l'octave, montée en puissance sans épuisement, tension sans résolution. Voix Muse Choir sans paroles sur Muse et Radiohead. Raffinement complet : contraste, mixage par pupitre, panoramiques, salle commune. DA plus propre."
+  "apk_sha256": "24db88fdca639493a41052b96695fbf11c05453a369d29ee9a5229e81426c6ac",
+  "apkSha256": "24db88fdca639493a41052b96695fbf11c05453a369d29ee9a5229e81426c6ac",
+  "notes": "Correction de l'écran marron de la v1.2 : page entièrement défilante, audio en arrière-plan, message d'erreur visible si besoin. 17 pièces, voix, essais théoriques, DA propre."
 }
