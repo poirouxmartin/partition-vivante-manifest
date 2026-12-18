@@ -1,13 +1,13 @@
 {
-  "version_code": 2,
-  "versionCode": 2,
-  "version_name": "1.1",
-  "versionName": "1.1",
-  "apk_url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/v1.1/Partition-vivante-v1-1.apk",
-  "apkUrl": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/v1.1/Partition-vivante-v1-1.apk",
-  "apk_size": 40964115,
-  "apkSize": 40964115,
-  "apk_sha256": "1cc89652045bc040ce2472a1d61d107a562f72b527751ae793f4052bdf1116cd",
-  "apkSha256": "1cc89652045bc040ce2472a1d61d107a562f72b527751ae793f4052bdf1116cd",
-  "notes": "14 pièces dont la nouvelle Fanfare du solstice. Rubato réduit de moitié, nuances et soufflets ajoutés partout, pédale piano, vélocités recalibrées, sections de cordes, rendu MuseSounds WAV puis MP3 320 kb/s, queue de réverbération conservée."
+  "version_code": 3,
+  "versionCode": 3,
+  "version_name": "1.2",
+  "versionName": "1.2",
+  "apk_url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/v1.2/Partition-vivante-v1-2.apk",
+  "apkUrl": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/v1.2/Partition-vivante-v1-2.apk",
+  "apk_size": 46564076,
+  "apkSize": 46564076,
+  "apk_sha256": "ad3d3abf4fc34feeb17d3e3c10733bedc01680c597f410f261cf38690142ea0d",
+  "apkSha256": "ad3d3abf4fc34feeb17d3e3c10733bedc01680c597f410f261cf38690142ea0d",
+  "notes": "17 pièces dont 3 essais théoriques : montées chromatiques bouclées à l'octave, montée en puissance sans épuisement, tension sans résolution. Voix Muse Choir sans paroles sur Muse et Radiohead. Raffinement complet : contraste, mixage par pupitre, panoramiques, salle commune. DA plus propre."
 }
