@@ -1,13 +1,13 @@
 {
-  "version_code": 5,
-  "versionCode": 5,
-  "version_name": "1.4",
-  "versionName": "1.4",
-  "apk_url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/v1.4/Partition-vivante-v1-4.apk",
-  "apkUrl": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/v1.4/Partition-vivante-v1-4.apk",
-  "apk_size": 46465772,
-  "apkSize": 46465772,
-  "apk_sha256": "2d80e51477d67724c9ad9ed7aa3c2610512e55649d958b92fc7f95ce88124b22",
-  "apkSha256": "2d80e51477d67724c9ad9ed7aa3c2610512e55649d958b92fc7f95ce88124b22",
-  "notes": "Rubato replacé aux moments naturels : approche sur la dominante, respirations aux cadences, temps remboursé. 17 pièces."
+  "version_code": 6,
+  "versionCode": 6,
+  "version_name": "1.5",
+  "versionName": "1.5",
+  "apk_url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/v1.5/Partition-vivante-v1-5.apk",
+  "apkUrl": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/v1.5/Partition-vivante-v1-5.apk",
+  "apk_size": 46490348,
+  "apkSize": 46490348,
+  "apk_sha256": "9340559d015126c17b150e900e403a6b1e439a370458e08a7186a042871397c8",
+  "apkSha256": "9340559d015126c17b150e900e403a6b1e439a370458e08a7186a042871397c8",
+  "notes": "Mise à jour automatique du contenu musical : nouvelles pièces sans réinstaller l'appli, Berceuse de la première neige par synchronisation."
 }
