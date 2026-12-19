@@ -1,31 +1,31 @@
 {
- "version_contenu": 1,
- "genere_le": "2026-12-19T18:06:15+01:00",
+ "version_contenu": 2,
+ "genere_le": "2026-12-19T19:51:41+01:00",
  "pieces": [
   {
    "id": "nocturne-re-mineur",
    "titre": "Nocturne en ré mineur",
    "famille": "Nocturnes",
    "description": "Arpèges main gauche, mélodie qui respire par-dessus — Ré mineur",
-   "version": 1,
+   "version": 2,
    "fichiers": {
     "mp3": {
-     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v1/nocturne-re-mineur.mp3",
-     "taille": 1420060,
-     "sha256": "e535bd6d2a6adef0c8d4517eb9f8180aa2a89e6d00b9f36cdc93315eb1451108"
+     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v2/nocturne-re-mineur.mp3",
+     "taille": 2626917,
+     "sha256": "3b4eb4349908e0c8e55d9959bb37435a07a22e174ee5edf32c089bc146661122"
     },
     "midi": {
-     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v1/nocturne-re-mineur.mid",
-     "taille": 783,
-     "sha256": "6da73675facb1d2415d7d156f9d03aa757e6b44cae9471d87e149de24b04b71e"
+     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v2/nocturne-re-mineur.mid",
+     "taille": 2469,
+     "sha256": "15900971002bdc2afceac95f6fa96f788789827bccf45dbc1f44640099c71baf"
     },
     "notes": {
-     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v1/nocturne-re-mineur-notes.json",
-     "taille": 1860,
-     "sha256": "e9be2e9e869a5f3fa4cd0bb827bca2314b6e1af98073a8328ff8d78934e99abb"
+     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v2/nocturne-re-mineur-notes.json",
+     "taille": 4477,
+     "sha256": "c1572f6175911e60db3f229afd07d6b24f3dbd11cf648a371fb49914ea73657e"
     }
    },
-   "duree_sec": 35.43,
+   "duree_sec": 65.62,
    "tonalite": "Ré mineur"
   },
   {
@@ -33,25 +33,25 @@
    "titre": "Nocturne complexe",
    "famille": "Nocturnes",
    "description": "Complexité harmonique poussée, accords étendus — Ré mineur",
-   "version": 1,
+   "version": 2,
    "fichiers": {
     "mp3": {
-     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v1/nocturne-complexe.mp3",
-     "taille": 2538101,
-     "sha256": "5f1f4cce33b894334f0e49dcd414320dcc5fdba0b033468838e43d1577c6ee9a"
+     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v2/nocturne-complexe.mp3",
+     "taille": 3107570,
+     "sha256": "871f61b571fa658a7306ae3a9270264757afa07845d7391090454d62007ab76a"
     },
     "midi": {
-     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v1/nocturne-complexe.mid",
-     "taille": 1830,
-     "sha256": "740f36958d817fd59a3d8cac4ad5c83b31c2d1c011673c05173a89fadc61c290"
+     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v2/nocturne-complexe.mid",
+     "taille": 3158,
+     "sha256": "c45c187a85c071c76a6fe3c97d6fa4e8f1c6e2e6cb61cff038a810578e0bf01c"
     },
     "notes": {
-     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v1/nocturne-complexe-notes.json",
-     "taille": 5093,
-     "sha256": "4be84e23efa2b2dde84c03bf1d9195d1de12253c837eb8aff2e53960cda649fd"
+     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v2/nocturne-complexe-notes.json",
+     "taille": 5742,
+     "sha256": "8d689f512ef1b6778fd63456b3b9ba927e9ddba86d1e96c1772b60c3966ab0f1"
     }
    },
-   "duree_sec": 63.39,
+   "duree_sec": 77.62,
    "tonalite": "Ré mineur"
   },
   {
@@ -59,25 +59,25 @@
    "titre": "Nocturne complexe v2",
    "famille": "Nocturnes",
    "description": "Napolitain élargi, diminué de passage, contrechant intérieur — Ré mineur",
-   "version": 1,
+   "version": 2,
    "fichiers": {
     "mp3": {
-     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v1/nocturne-complexe-v2.mp3",
-     "taille": 2554819,
-     "sha256": "eecdea556f13ccd1b3ee6daad6c57735ec61fe22fc1b5a98ed9b2daab0b9489b"
+     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v2/nocturne-complexe-v2.mp3",
+     "taille": 2935162,
+     "sha256": "9a3b355b1717ea7da6ca9d0a102e6b08737676d3557b541e6470bac97762bfbd"
     },
     "midi": {
-     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v1/nocturne-complexe-v2.mid",
-     "taille": 1838,
-     "sha256": "c9e92855b11f0d1793867e1fbb7de2475ca527569c11f1b2b395170d844e6048"
+     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v2/nocturne-complexe-v2.mid",
+     "taille": 2794,
+     "sha256": "43076a94867699c91b27d3d07da6626281f8e254a1566deec150e83e2872df8a"
     },
     "notes": {
-     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v1/nocturne-complexe-v2-notes.json",
-     "taille": 5080,
-     "sha256": "50e1f72a16886337257288fab6a2b2253e9cb32d9adef65da562944002449298"
+     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v2/nocturne-complexe-v2-notes.json",
+     "taille": 4597,
+     "sha256": "6ac02c1c9c859c7d16c84d080f71cd34da532d66d9c8fc258411cde0e9dbab22"
     }
    },
-   "duree_sec": 63.79,
+   "duree_sec": 73.32,
    "tonalite": "Ré mineur"
   },
   {
@@ -85,25 +85,25 @@
    "titre": "Chopin — « Nocturne en la bémol majeur »",
    "famille": "Styles",
    "description": "Mélodie chantante ornementée, 12/8, rubato aux cadences — La bémol majeur",
-   "version": 1,
+   "version": 2,
    "fichiers": {
     "mp3": {
-     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v1/style-chopin.mp3",
-     "taille": 2569448,
-     "sha256": "e48c0b833295bd23ff02611ce6785ca9517aca059f80f649b622d75e6334947a"
+     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v2/style-chopin.mp3",
+     "taille": 2795146,
+     "sha256": "227a76c38e445239905e99a46d86d7a6b46776d10deda6a91c4838fa0c1b93bb"
     },
     "midi": {
-     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v1/style-chopin.mid",
-     "taille": 2549,
-     "sha256": "de909bf76f07d961d374c97b3a31bd6d4bc2de4d5069397067a4101395730df0"
+     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v2/style-chopin.mid",
+     "taille": 3815,
+     "sha256": "e08c4ba13f439eb0fa3ee63e0e3fcc431b4ae18d20d9ffc2d805770b1f15a25f"
     },
     "notes": {
-     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v1/style-chopin-notes.json",
-     "taille": 7238,
-     "sha256": "eaa92ea4e78b2211e67d0d0f5ca798391238e15483a8785835cd72be860bbb6f"
+     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v2/style-chopin-notes.json",
+     "taille": 7214,
+     "sha256": "0b9dba1672e423ce02e4355fed9e362fbd764201bb6ad862ab2e57e449c85442"
     }
    },
-   "duree_sec": 64.17,
+   "duree_sec": 69.8,
    "tonalite": "La bémol majeur"
   },
   {
@@ -111,25 +111,25 @@
    "titre": "Rachmaninov — « Cloches de minuit »",
    "famille": "Styles",
    "description": "Cloches graves, accords pleins, montée pp vers ff — Sol mineur",
-   "version": 1,
+   "version": 2,
    "fichiers": {
     "mp3": {
-     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v1/style-rachmaninov.mp3",
-     "taille": 2522427,
-     "sha256": "1e9de261872f17533ab0211b519f01f6d6d83fec7abffcbc052cc98b1797999c"
+     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v2/style-rachmaninov.mp3",
+     "taille": 3035472,
+     "sha256": "ea4391a7519f856313e38c21dc2dd919b6b16f1c209be94540647ddde540ea44"
     },
     "midi": {
-     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v1/style-rachmaninov.mid",
-     "taille": 2040,
-     "sha256": "3b609ee70641910f0c201a6044f6b99f315a2987ea677caf7d5dffc6d0b64859"
+     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v2/style-rachmaninov.mid",
+     "taille": 2964,
+     "sha256": "e2948de624a3a99b85ae6719298076152e22433ab3fee3acc42c01f1701d3623"
     },
     "notes": {
-     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v1/style-rachmaninov-notes.json",
-     "taille": 6665,
-     "sha256": "8d3b771d5122effc2f79717d9ad1514e5c63005b629bb8460e6d94eca1f21ecb"
+     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v2/style-rachmaninov-notes.json",
+     "taille": 5806,
+     "sha256": "5b3644fc4589f9979f1084982caffeaf65206a89f4abc84678a648186ab5d9fb"
     }
    },
-   "duree_sec": 62.98,
+   "duree_sec": 75.83,
    "tonalite": "Sol mineur"
   },
   {
@@ -137,25 +137,25 @@
    "titre": "Martin — « Règle et jeu »",
    "famille": "Styles",
    "description": "Canon : thème, octave, inversion, rétrograde — tout calculé — La mineur",
-   "version": 1,
+   "version": 2,
    "fichiers": {
     "mp3": {
-     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v1/style-martin.mp3",
-     "taille": 2479587,
-     "sha256": "47df04f9aecd1a2033ddda5d575050554814cdaea8976c48f00e0a89bcecb057"
+     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v2/style-martin.mp3",
+     "taille": 3337448,
+     "sha256": "0f8fa86b14b309571bd7a9ce9104ce2545ba3f12de80a0923d21bc66c4a9d067"
     },
     "midi": {
-     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v1/style-martin.mid",
-     "taille": 1446,
-     "sha256": "f5a1bb695427a7ec84864c6ac8f9a64c0bef1dc45dcdb8e18db6215d11b54ae1"
+     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v2/style-martin.mid",
+     "taille": 3951,
+     "sha256": "1d7dc47812f00413cdc62ac7d8d03f8a6bbbddf2eb3ec367d0317feac41dc97f"
     },
     "notes": {
-     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v1/style-martin-notes.json",
-     "taille": 3210,
-     "sha256": "0fb9fed32a30d908c090d61207c683a3a97e95ea1a9b633cccdc828f146f1a90"
+     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v2/style-martin-notes.json",
+     "taille": 6368,
+     "sha256": "6fe15371c52480c548050773ef440dfde06416dd2fc9662d37634217b2e80f2c"
     }
    },
-   "duree_sec": 61.93,
+   "duree_sec": 83.37,
    "tonalite": "La mineur"
   },
   {
@@ -163,25 +163,25 @@
    "titre": "« Ce qu'il reste » — cœur brisé",
    "famille": "Diptyque des sentiments",
    "description": "Un homme seul au piano, la nuit ; les phrases se brisent — La mineur",
-   "version": 1,
+   "version": 2,
    "fichiers": {
     "mp3": {
-     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v1/coeur-brise.mp3",
-     "taille": 4077236,
-     "sha256": "85131a838a980226c1a667a227e7f32f586a44b261ceb73b6d67ca44a54b1169"
+     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v2/coeur-brise.mp3",
+     "taille": 4171276,
+     "sha256": "6c1005d3dd4e043f1191b58b606cd46c88007a2446cca43d27424bc76e1fcf4c"
     },
     "midi": {
-     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v1/coeur-brise.mid",
-     "taille": 1780,
-     "sha256": "dd4abc4c3f694b918d18f9f2ff9f77ec07ba8a75eee3080ad13cd9ed9ccefb12"
+     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v2/coeur-brise.mid",
+     "taille": 3393,
+     "sha256": "fc6212a6f4e3de522201f705cf1409dc081c369fc29383e90b8a2b1b5b03bd26"
     },
     "notes": {
-     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v1/coeur-brise-notes.json",
-     "taille": 4711,
-     "sha256": "a18aa76554a73421cfdb29f8c882b29349cbb38a31b4a7b7bd403ba478c3764d"
+     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v2/coeur-brise-notes.json",
+     "taille": 5559,
+     "sha256": "3f809a64a221537c9feeec0e31e93aaff7066361269ad9299738133f363c4a30"
     }
    },
-   "duree_sec": 101.88,
+   "duree_sec": 104.22,
    "tonalite": "La mineur"
   },
   {
@@ -189,25 +189,25 @@
    "titre": "« Sur un nuage » — amoureux",
    "famille": "Diptyque des sentiments",
    "description": "Valse lente, arpèges qui montent sans retomber — Fa majeur lydien",
-   "version": 1,
+   "version": 2,
    "fichiers": {
     "mp3": {
-     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v1/amoureux.mp3",
-     "taille": 2239260,
-     "sha256": "7900cfeb57d67e4e6d617e361d123e9d7a3a63609ddef12365658192dc1319d5"
+     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v2/amoureux.mp3",
+     "taille": 2543325,
+     "sha256": "24c4620fa67fc66326d31a673061b2bf682de5e6594474e51590745af219f3af"
     },
     "midi": {
-     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v1/amoureux.mid",
-     "taille": 1294,
-     "sha256": "c3bcb66e88e9e9c806bc34dc2cce0b808aa24b32d80ca392e1fcf42209cee8cb"
+     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v2/amoureux.mid",
+     "taille": 2394,
+     "sha256": "5acf86bb7385d1d9fd997888cb2ad033893b5e7b4be0c2d8b7bca9516835cda4"
     },
     "notes": {
-     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v1/amoureux-notes.json",
-     "taille": 3289,
-     "sha256": "aabdbb15d2d3d1537581e70479e211192ceb886ad0bf813e3ded3071223ed02e"
+     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v2/amoureux-notes.json",
+     "taille": 4291,
+     "sha256": "3707bcde1f78bce7d32b0261d82adc9d68a83ee42ddcd5f2dbf2bfc4d2c9cf63"
     }
    },
-   "duree_sec": 55.91,
+   "duree_sec": 63.52,
    "tonalite": "Fa majeur lydien"
   },
   {
@@ -215,25 +215,25 @@
    "titre": "Radiohead — « Marée basse »",
    "famille": "Styles",
    "description": "5/4 tenu, arpèges clean, voix soprano, harmonie modale jamais résolue — Ré dorien",
-   "version": 1,
+   "version": 2,
    "fichiers": {
     "mp3": {
-     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v1/style-radiohead.mp3",
-     "taille": 2765889,
-     "sha256": "04f054b86de8412179156be0ed184c0f90eeef1c1ef95570a67cfae631a76890"
+     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v2/style-radiohead.mp3",
+     "taille": 2756485,
+     "sha256": "fa17ffe939ba21e5951cafe5511e6fc75ac10afd550a45e0344fb012c58b1da2"
     },
     "midi": {
-     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v1/style-radiohead.mid",
-     "taille": 5779,
-     "sha256": "beafe3c79e709fa2a5364c4c13aa8b2bcbb5fd69dd2017ee61a8604b0a3f018f"
+     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v2/style-radiohead.mid",
+     "taille": 5264,
+     "sha256": "b8878e9d712d7d5659a43d50acc5f2d72e9ebca77d1daa7f355f18e4866e493d"
     },
     "notes": {
-     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v1/style-radiohead-notes.json",
-     "taille": 15254,
-     "sha256": "319b2439478ab9543c39df5d424689403c23c71305c2d22de151d89e4a674f9b"
+     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v2/style-radiohead-notes.json",
+     "taille": 13942,
+     "sha256": "1b4880d06afe36e00ff117f5b9ef7b5fc6b6da517ae45dbcad4825af6ec54fa7"
     }
    },
-   "duree_sec": 69.09,
+   "duree_sec": 68.84,
    "tonalite": "Ré dorien"
   },
   {
@@ -241,25 +241,25 @@
    "titre": "Muse — « Verre et tonnerre »",
    "famille": "Styles",
    "description": "Piano néo-classique en doubles-croches, voix soprano, climax en cascades — Ré mineur",
-   "version": 1,
+   "version": 2,
    "fichiers": {
     "mp3": {
-     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v1/style-muse.mp3",
-     "taille": 2540191,
-     "sha256": "ccb7fc7fef30dc70d22ef4c1bea38fcb40b7461ea6b3ce62b565671fb30d56df"
+     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v2/style-muse.mp3",
+     "taille": 2552729,
+     "sha256": "50d399e3db742cfe095b1439bd9b8268c8beb614be39798f5bb4dfb601773fa7"
     },
     "midi": {
-     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v1/style-muse.mid",
-     "taille": 13995,
-     "sha256": "62fe2e645f5b2dbd5af7a35d44069153da61bea42abdf9937044b4226419a75c"
+     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v2/style-muse.mid",
+     "taille": 13115,
+     "sha256": "0ea7f876837118da6a0a733a9360f896c0c6d4456c2857aa9f4a697e4764d086"
     },
     "notes": {
-     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v1/style-muse-notes.json",
-     "taille": 34148,
-     "sha256": "4a15af4c3e2a5a486f5683c435575f4a8abaf66e9c2d724d3b17a652be12f2fa"
+     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v2/style-muse-notes.json",
+     "taille": 31247,
+     "sha256": "514fec83ab998adbbcfcf7fec59fe435036552ab4587e36a9e03b89351ab071e"
     }
    },
-   "duree_sec": 63.44,
+   "duree_sec": 63.74,
    "tonalite": "Ré mineur"
   },
   {
@@ -267,25 +267,25 @@
    "titre": "BlitzVolley — « Smash sur la plage ! »",
    "famille": "Styles",
    "description": "Boucle arcade I–V–vi–IV, à écouter en boucle — Do majeur",
-   "version": 1,
+   "version": 2,
    "fichiers": {
     "mp3": {
-     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v1/style-blitzvolley.mp3",
-     "taille": 2308223,
-     "sha256": "6197004bedb622c2e1c4ee12e223be3fd24edec4b67250c9bdcfe2f7ab2a0863"
+     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v2/style-blitzvolley.mp3",
+     "taille": 2196419,
+     "sha256": "8b71769833725eea36f1804aeca0353ca9a1d2beef168d6ebf2169de4dd8f236"
     },
     "midi": {
-     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v1/style-blitzvolley.mid",
-     "taille": 12600,
-     "sha256": "7f2c1e93c099e38eac53ad98665fe5a47203b118ddd1bf25826205766afb74f9"
+     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v2/style-blitzvolley.mid",
+     "taille": 14146,
+     "sha256": "001ce64b9d05e597e56995ee1df5020297f676ee38cf5ba6cde2a35ffc46ea93"
     },
     "notes": {
-     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v1/style-blitzvolley-notes.json",
-     "taille": 34587,
-     "sha256": "37f18ed0fcb6c0d91bad93ca091f13dae3edef98b85226f54e8725f35a01aa25"
+     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v2/style-blitzvolley-notes.json",
+     "taille": 39226,
+     "sha256": "8c3c804e0dd2b45e33157d24b3a2b06fbe4585b129d766550e11c9ad7dbda4f7"
     }
    },
-   "duree_sec": 57.64,
+   "duree_sec": 54.86,
    "tonalite": "Do majeur"
   },
   {
@@ -293,25 +293,25 @@
    "titre": "« Aube sur la Garonne »",
    "famille": "Orchestral",
    "description": "Piano, harpe, flûte, cordes et chœur — la lumière monte — Fa majeur lydien",
-   "version": 1,
+   "version": 2,
    "fichiers": {
     "mp3": {
-     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v1/aube-sur-la-garonne.mp3",
-     "taille": 3647782,
-     "sha256": "500896b2ecda6f19a8e7bbfa06d2bc98d4f83edcbab07c760a838c28d601b7c1"
+     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v2/aube-sur-la-garonne.mp3",
+     "taille": 3636289,
+     "sha256": "0c7bdf6d57bd65dada384beb9b225177d6c1e6419d82990334ee0f6bb12b114e"
     },
     "midi": {
-     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v1/aube-sur-la-garonne.mid",
-     "taille": 7882,
-     "sha256": "bafe9dae55cea3f21e1d18a18ca872a38cc4768c0af49ab59a9e8d55c91b9849"
+     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v2/aube-sur-la-garonne.mid",
+     "taille": 5194,
+     "sha256": "587faa3f8a7bdf3ac7e923669fc471691c65773fed9d2aac3c72a30d69019a26"
     },
     "notes": {
-     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v1/aube-sur-la-garonne-notes.json",
-     "taille": 15859,
-     "sha256": "1a4d97c15bf110619faa4874888e5a0fff9b9528e3bb70710f7a540b70da6cf9"
+     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v2/aube-sur-la-garonne-notes.json",
+     "taille": 9180,
+     "sha256": "bbb03f5e3dd4aae9d02ff61d354bc52a97751614d2fb6d20868b4129d6dd873f"
     }
    },
-   "duree_sec": 91.12,
+   "duree_sec": 90.85,
    "tonalite": "Fa majeur lydien"
   },
   {
@@ -319,25 +319,25 @@
    "titre": "« Clair de décembre »",
    "famille": "Orchestral",
    "description": "Piano, cordes et voix discrète : le piano chante, les cordes veillent — Ré mineur",
-   "version": 1,
+   "version": 2,
    "fichiers": {
     "mp3": {
-     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v1/clair-de-decembre.mp3",
-     "taille": 3343717,
-     "sha256": "4b598e4e224bc54d181ba6cb0107da9cf573fd655496a9349c2c852695cd3e03"
+     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v2/clair-de-decembre.mp3",
+     "taille": 3286248,
+     "sha256": "827d82dd89e78223d74190219336295b696bc1f543e1e75127c8024afefda7f5"
     },
     "midi": {
-     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v1/clair-de-decembre.mid",
-     "taille": 5899,
-     "sha256": "10d0c48d7968c2aa554fb26adffd27f39e27f74202750a67471d3cb04aba4f9d"
+     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v2/clair-de-decembre.mid",
+     "taille": 4406,
+     "sha256": "6d20ad7d3f9fcb6e5c8154430de3726f603ed7d798cf8edbe9897e8dc4095db7"
     },
     "notes": {
-     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v1/clair-de-decembre-notes.json",
-     "taille": 10984,
-     "sha256": "de1af41818cd359150abdae3514f2f8f7a4d9f6d38b43d039da1f291e214c0ca"
+     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v2/clair-de-decembre-notes.json",
+     "taille": 7552,
+     "sha256": "85237903c0e7005517b1be0efd6cd0c43e138bd96d5febc7bd9a4d594fa2b303"
     }
    },
-   "duree_sec": 83.53,
+   "duree_sec": 82.09,
    "tonalite": "Ré mineur"
   },
   {
@@ -345,25 +345,25 @@
    "titre": "« Fanfare du solstice »",
    "famille": "Orchestral",
    "description": "Cuivres, percussions, cordes et harpe — le soleil revient — Mi bémol majeur",
-   "version": 1,
+   "version": 2,
    "fichiers": {
     "mp3": {
-     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v1/fanfare-du-solstice.mp3",
-     "taille": 3447162,
-     "sha256": "ef97482f4fd4f3a635ae2c08183d63124bc48954558a0761ade78cc948d5da56"
+     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v2/fanfare-du-solstice.mp3",
+     "taille": 3323864,
+     "sha256": "e943d4dad3dca0e0b27db0eba062b235a63be2bb1cfdc25253cbcba5c7e6d9a5"
     },
     "midi": {
-     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v1/fanfare-du-solstice.mid",
-     "taille": 11614,
-     "sha256": "48c0293d3d0faed68b7af6710a5ce8d71d5996224277f731f72055507d0b7e6e"
+     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v2/fanfare-du-solstice.mid",
+     "taille": 9996,
+     "sha256": "304c1c9ef3d0f843b2c57cd3179c02a6480c2522b5d4a9126b37172b883d5b5b"
     },
     "notes": {
-     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v1/fanfare-du-solstice-notes.json",
-     "taille": 24753,
-     "sha256": "38ff2a6c7baea9037b12d3a1f8b8412eb892858bd995efa82937d4061c07bbb4"
+     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v2/fanfare-du-solstice-notes.json",
+     "taille": 19612,
+     "sha256": "39d9af562c8d148693c6d0f4dc46941f0bfb241384256180002a1501e1462211"
     }
    },
-   "duree_sec": 86.1,
+   "duree_sec": 83.02,
    "tonalite": "Mi bémol majeur"
   },
   {
@@ -371,25 +371,25 @@
    "titre": "« Berceuse de la première neige »",
    "famille": "Orchestral",
    "description": "Boîte à musique, harpe, altos et violoncelles — berceuse en 3/4, la neige tombe sans bruit — Ré majeur",
-   "version": 1,
+   "version": 2,
    "fichiers": {
     "mp3": {
-     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v1/berceuse-premiere-neige.mp3",
-     "taille": 3844223,
-     "sha256": "3f936996f4342cfe4246f3eb4810ef6135ad23c87411d223ba4a412db18c1851"
+     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v2/berceuse-premiere-neige.mp3",
+     "taille": 3834819,
+     "sha256": "fed5d7e5740e4b295845d3ece60e5af7c096124d22cfb6ba3518a018e6209143"
     },
     "midi": {
-     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v1/berceuse-premiere-neige.mid",
-     "taille": 5240,
-     "sha256": "a1472e70aa168cfd9c21bf5b83cfdd1b54bbd65ffc778fed3aa23c3adcfedc56"
+     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v2/berceuse-premiere-neige.mid",
+     "taille": 4900,
+     "sha256": "46d678ea3a79d87a4491bed2d6f65c370c92cf3d0c951761f6d01f4d23252a78"
     },
     "notes": {
-     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v1/berceuse-premiere-neige-notes.json",
-     "taille": 8878,
-     "sha256": "0c2411b0db91514b68d9622a76290bc75c94cd6260c3349601625b950bf6fea0"
+     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v2/berceuse-premiere-neige-notes.json",
+     "taille": 8194,
+     "sha256": "0f075ac5027b5549af019c5cae83e2f646dc1a4bcfd7a38b47216b8cddee5fa1"
     }
    },
-   "duree_sec": 96.03,
+   "duree_sec": 95.8,
    "tonalite": "Ré majeur"
   },
   {
@@ -397,25 +397,25 @@
    "titre": "« L'escalier de verre »",
    "famille": "Essais théoriques",
    "description": "Essai théorique — montée chromatique bouclée, les 12 degrés, boucle de 30 s — Do majeur, 12 degrés chromatiques",
-   "version": 1,
+   "version": 2,
    "fichiers": {
     "mp3": {
-     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v1/montee-chromatique.mp3",
-     "taille": 2521382,
-     "sha256": "59461ab95506459f52f5102ba1ed3149cdef205940dfee6368146f782d681495"
+     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v2/montee-chromatique.mp3",
+     "taille": 2402264,
+     "sha256": "30e40692954969c713ebe9bd8f9f6b4bc7b56d149aad76fd28c71f55672e37cc"
     },
     "midi": {
-     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v1/montee-chromatique.mid",
-     "taille": 7550,
-     "sha256": "5073061366f02bd960d6f94c69f94b44422ceac49ee177c38ed8bb3f28ed8557"
+     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v2/montee-chromatique.mid",
+     "taille": 5597,
+     "sha256": "17addae8a454bbff0e7c14bc08da0ebedf0819892c76d2950302d64ddd0515e9"
     },
     "notes": {
-     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v1/montee-chromatique-notes.json",
-     "taille": 19552,
-     "sha256": "e285435824b6a1f46defef57329c488577451c5932600f285d9588df8ede2bc7"
+     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v2/montee-chromatique-notes.json",
+     "taille": 14079,
+     "sha256": "02be46a4d19adfba5f465ebb0dadb742dbf1fd71995bf417aba1bd554a83e7ce"
     }
    },
-   "duree_sec": 62.97,
+   "duree_sec": 60.0,
    "tonalite": "Do majeur, 12 degrés chromatiques"
   },
   {
@@ -423,25 +423,25 @@
    "titre": "« Escalier sans fin »",
    "famille": "Essais théoriques",
    "description": "Essai théorique — dominantes chromatiques, effet Shepard, boucle de 25,7 s — La, 12 dominantes ascendantes",
-   "version": 1,
+   "version": 2,
    "fichiers": {
     "mp3": {
-     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v1/escalier-sans-fin.mp3",
-     "taille": 2179701,
-     "sha256": "369d6975d8814082b64a8fb87a7f90ddd1d995d3f1d2541337d8304beddbb310"
+     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v2/escalier-sans-fin.mp3",
+     "taille": 2059538,
+     "sha256": "2fbe6e30b5334d527ba11d6d3eae88c6563144ac098ff24a845241b5b95bdc36"
     },
     "midi": {
-     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v1/escalier-sans-fin.mid",
-     "taille": 6553,
-     "sha256": "6b9e326e0f99e67ca14d1fc3dbb3cab5d575c47bba86de8585242e98065720db"
+     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v2/escalier-sans-fin.mid",
+     "taille": 6620,
+     "sha256": "bea19230c36b3fcb757a1c32e4da085383b61e6b37a6aadd9fca0a00bb03a232"
     },
     "notes": {
-     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v1/escalier-sans-fin-notes.json",
-     "taille": 19466,
-     "sha256": "b07c0ea4d160cbf61aa886b12984c2bade10394accb3462a7e65f1988848f049"
+     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v2/escalier-sans-fin-notes.json",
+     "taille": 18820,
+     "sha256": "2d2ca4c18545f711b7b885abdf149a700f99b43c7e25f3ec2990e42035a07980"
     }
    },
-   "duree_sec": 54.41,
+   "duree_sec": 51.43,
    "tonalite": "La, 12 dominantes ascendantes"
   },
   {
@@ -449,27 +449,53 @@
    "titre": "« La dominante éternelle »",
    "famille": "Essais théoriques",
    "description": "Essai théorique — tension sans résolution, pédale de dominante, bouclable (53,3 s) — La mineur, pédale de dominante (mi)",
+   "version": 2,
+   "fichiers": {
+    "mp3": {
+     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v2/dominante-eternelle.mp3",
+     "taille": 2135815,
+     "sha256": "6c752aceac741829468ee9401f4cae55c642ebe08e0cce98264539a83af7a9ee"
+    },
+    "midi": {
+     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v2/dominante-eternelle.mid",
+     "taille": 2429,
+     "sha256": "37dcd587d153f92ca0992f5aa532c800a1435ea7dce039832893b8e49834ad29"
+    },
+    "notes": {
+     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v2/dominante-eternelle-notes.json",
+     "taille": 6164,
+     "sha256": "31ee3ac95dc6a08ddd9bdc1a7086920d53e0f2bf93feef119ad02ee0699a26bb"
+    }
+   },
+   "duree_sec": 53.33,
+   "tonalite": "La mineur, pédale de dominante (mi)"
+  },
+  {
+   "id": "etude-motif",
+   "titre": "Étude du motif",
+   "famille": "Études",
+   "description": "Piano solo — un motif de quatre notes exposé, inversé, fragmenté, puis éteint dans un silence avant la cadence finale — Ré mineur",
    "version": 1,
    "fichiers": {
     "mp3": {
-     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v1/dominante-eternelle.mp3",
-     "taille": 2248664,
-     "sha256": "be44040166664107b0c65fa8ff7a7dfe94514c48778f12b149b7ef2dc29e2175"
+     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v2/etude-motif.mp3",
+     "taille": 3099211,
+     "sha256": "bdd0d67657931cb30f2b4e56b99be63da253509045ed5c0a70380deb5f1ca5e5"
     },
     "midi": {
-     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v1/dominante-eternelle.mid",
-     "taille": 1886,
-     "sha256": "c1d488e11850fe3c423247140dafa360aa59f2b811146937ff2a0559443d42f9"
+     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v2/etude-motif.mid",
+     "taille": 3779,
+     "sha256": "06aba2a55a3837907282968581bb58fdbf2b16741ef84d56e15bc218d58b65ea"
     },
     "notes": {
-     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v1/dominante-eternelle-notes.json",
-     "taille": 4564,
-     "sha256": "450ad42504b9b495564a2b73e5193d9cd07edff1804557c4fc31f3083fb76acf"
+     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v2/etude-motif-notes.json",
+     "taille": 6852,
+     "sha256": "5b1912ae703ad3cb8975a8fe1398af2cf4ea02593995c1a6906481fe1a0a8747"
     }
    },
-   "duree_sec": 56.14,
-   "tonalite": "La mineur, pédale de dominante (mi)"
+   "duree_sec": 77.41,
+   "tonalite": "Ré mineur"
   }
  ],
- "version": 1
+ "version": 2
 }
