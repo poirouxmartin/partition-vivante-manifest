@@ -1,6 +1,6 @@
 {
- "version_contenu": 3,
- "genere_le": "2026-12-19T20:55:23+00:00",
+ "version_contenu": 4,
+ "genere_le": "2026-12-19T21:02:04+00:00",
  "pieces": [
   {
    "id": "nocturne-re-mineur",
@@ -500,28 +500,28 @@
    "id": "roue-des-quintes",
    "titre": "La roue des quintes",
    "famille": "Études",
-   "description": "Folia, marche des quintes et tierce romantique en une arche — La mineur",
-   "version": 1,
+   "description": "Version narrative — un seul arc : thème, marche des quintes, pédale de dominante, pic unique, retour apaisé — La mineur",
+   "version": 2,
    "fichiers": {
     "mp3": {
-     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v3/roue-des-quintes.mp3",
-     "taille": 4313382,
-     "sha256": "549fb2c198cadaedabb28fc00f2957f39a3b5c51555d6b9168afbaeba6997c5c"
+     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v4/roue-des-quintes.mp3",
+     "taille": 4846280,
+     "sha256": "0f15eb9c21ad2711b58702d36415607c0167d4f5338ff51561bb8ab2078def44"
     },
     "midi": {
-     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v3/roue-des-quintes.mid",
-     "taille": 5209,
-     "sha256": "d34d5f554d7e8971abb4651aab8cdf10feceec5d6d5936f5e14f3e44844513a4"
+     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v4/roue-des-quintes.mid",
+     "taille": 6421,
+     "sha256": "9a1e8de44407adf192eb372e409b673a56d8b5ecb6038293bf1baec39e5b5112"
     },
     "notes": {
-     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v3/roue-des-quintes-notes.json",
-     "taille": 11926,
-     "sha256": "69ae82589d7b5c2e2e9601d3f5d6d2268d1de5df6b29347645d0ce840d4781f6"
+     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v4/roue-des-quintes-notes.json",
+     "taille": 12724,
+     "sha256": "8b771733ed429f765a0b416cb8346f31425b0a49c57f6202576e25cb89e1a78c"
     }
    },
-   "duree_sec": 107.76,
+   "duree_sec": 121.09,
    "tonalite": "La mineur"
   }
  ],
- "version": 3
+ "version": 4
 }
