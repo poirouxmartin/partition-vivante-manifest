@@ -1,5 +1,5 @@
 {
- "version_contenu": 4,
+ "version_contenu": 5,
  "genere_le": "2026-12-19T21:02:04+00:00",
  "pieces": [
   {
@@ -393,6 +393,32 @@
    "tonalite": "Ré majeur"
   },
   {
+   "id": "veille-du-solstice",
+   "titre": "« Veille du solstice »",
+   "famille": "Orchestral",
+   "description": "Guitare nylon, cloches à main et violoncelles — veillée en 6/8, la lumière revient au pic — Mi mineur",
+   "tonalite": "Mi mineur",
+   "duree_sec": 99.5,
+   "version": 1,
+   "fichiers": {
+    "mp3": {
+     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v5/veille-du-solstice.mp3",
+     "taille": 3983195,
+     "sha256": "ad740bb7a2fc92e46c57a01b62d50b79408b1a73a2d6c44800ad47502e992d40"
+    },
+    "midi": {
+     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v5/veille-du-solstice.mid",
+     "taille": 4586,
+     "sha256": "173203fad2ccadb6d2edb4b83015069f4930bb832219134a3a5a200902cf4466"
+    },
+    "notes": {
+     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v5/veille-du-solstice-notes.json",
+     "taille": 7597,
+     "sha256": "010ae57cc4a5deca204b493a380fa746a3a8e6a5cd2e5d244b7363a243d83c82"
+    }
+   }
+  },
+  {
    "id": "montee-chromatique",
    "titre": "« L'escalier de verre »",
    "famille": "Essais théoriques",
@@ -523,5 +549,5 @@
    "tonalite": "La mineur"
   }
  ],
- "version": 4
+ "version": 5
 }
