@@ -1,5 +1,5 @@
 {
- "version_contenu": 5,
+ "version_contenu": 6,
  "genere_le": "2026-12-19T21:02:04+00:00",
  "pieces": [
   {
@@ -402,21 +402,47 @@
    "version": 1,
    "fichiers": {
     "mp3": {
-     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v5/veille-du-solstice.mp3",
+     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v6/veille-du-solstice.mp3",
      "taille": 3983195,
      "sha256": "ad740bb7a2fc92e46c57a01b62d50b79408b1a73a2d6c44800ad47502e992d40"
     },
     "midi": {
-     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v5/veille-du-solstice.mid",
+     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v6/veille-du-solstice.mid",
      "taille": 4586,
      "sha256": "173203fad2ccadb6d2edb4b83015069f4930bb832219134a3a5a200902cf4466"
     },
     "notes": {
-     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v5/veille-du-solstice-notes.json",
+     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v6/veille-du-solstice-notes.json",
      "taille": 7597,
      "sha256": "010ae57cc4a5deca204b493a380fa746a3a8e6a5cd2e5d244b7363a243d83c82"
     }
    }
+  },
+  {
+   "id": "le-jour-le-plus-court",
+   "titre": "Le jour le plus court",
+   "famille": "Orchestral",
+   "description": "Chœur et bois pour le solstice — thème à la flûte, les sopranes rejoignent la mélodie, pic unique — La dorien",
+   "version": 1,
+   "fichiers": {
+    "mp3": {
+     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v6/le-jour-le-plus-court.mp3",
+     "taille": 4022901,
+     "sha256": "ffd8fee445216d77a67a4e3d1c99abba399e38e876f3febfc98ae3e333309ba8"
+    },
+    "midi": {
+     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v6/le-jour-le-plus-court.mid",
+     "taille": 6134,
+     "sha256": "0e9060a93cbea5fdc5cb9444a751ba9a12e42fd5115890c85e789b53e2fb1d9e"
+    },
+    "notes": {
+     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v6/le-jour-le-plus-court-notes.json",
+     "taille": 12697,
+     "sha256": "6522ac1bc5e687d71250475fc52da76eac09b49c2570d6628a53074eb2006181"
+    }
+   },
+   "duree_sec": 100.51,
+   "tonalite": "La dorien"
   },
   {
    "id": "montee-chromatique",
@@ -549,5 +575,5 @@
    "tonalite": "La mineur"
   }
  ],
- "version": 5
+ "version": 6
 }
