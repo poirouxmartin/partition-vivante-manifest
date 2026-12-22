@@ -1,5 +1,5 @@
 {
- "version_contenu": 6,
+ "version_contenu": 7,
  "genere_le": "2026-12-19T21:02:04+00:00",
  "pieces": [
   {
@@ -402,17 +402,17 @@
    "version": 1,
    "fichiers": {
     "mp3": {
-     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v6/veille-du-solstice.mp3",
+     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v7/veille-du-solstice.mp3",
      "taille": 3983195,
      "sha256": "ad740bb7a2fc92e46c57a01b62d50b79408b1a73a2d6c44800ad47502e992d40"
     },
     "midi": {
-     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v6/veille-du-solstice.mid",
+     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v7/veille-du-solstice.mid",
      "taille": 4586,
      "sha256": "173203fad2ccadb6d2edb4b83015069f4930bb832219134a3a5a200902cf4466"
     },
     "notes": {
-     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v6/veille-du-solstice-notes.json",
+     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v7/veille-du-solstice-notes.json",
      "taille": 7597,
      "sha256": "010ae57cc4a5deca204b493a380fa746a3a8e6a5cd2e5d244b7363a243d83c82"
     }
@@ -426,17 +426,17 @@
    "version": 1,
    "fichiers": {
     "mp3": {
-     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v6/le-jour-le-plus-court.mp3",
+     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v7/le-jour-le-plus-court.mp3",
      "taille": 4022901,
      "sha256": "ffd8fee445216d77a67a4e3d1c99abba399e38e876f3febfc98ae3e333309ba8"
     },
     "midi": {
-     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v6/le-jour-le-plus-court.mid",
+     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v7/le-jour-le-plus-court.mid",
      "taille": 6134,
      "sha256": "0e9060a93cbea5fdc5cb9444a751ba9a12e42fd5115890c85e789b53e2fb1d9e"
     },
     "notes": {
-     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v6/le-jour-le-plus-court-notes.json",
+     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v7/le-jour-le-plus-court-notes.json",
      "taille": 12697,
      "sha256": "6522ac1bc5e687d71250475fc52da76eac09b49c2570d6628a53074eb2006181"
     }
@@ -573,7 +573,33 @@
    },
    "duree_sec": 121.09,
    "tonalite": "La mineur"
+  },
+  {
+   "id": "la-lumiere-revient",
+   "titre": "La lumière revient",
+   "famille": "Orchestral",
+   "description": "Marimba, vibraphone, glockenspiel, timbales et percussions — le lendemain du solstice, la lumière regagne",
+   "version": 1,
+   "fichiers": {
+    "mp3": {
+     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v7/la-lumiere-revient.mp3",
+     "taille": 2747080,
+     "sha256": "a56e930d693d273e4964ab2040ef9392b9349088c7e01293bd9c4eb2a795f525"
+    },
+    "midi": {
+     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v7/la-lumiere-revient.mid",
+     "taille": 6540,
+     "sha256": "515cba0aa5c9c23944b7a6240a78db4b6a3292ad94c3cdf2276950dee89d6017"
+    },
+    "notes": {
+     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v7/la-lumiere-revient-notes.json",
+     "taille": 15893,
+     "sha256": "36190e235b8ea43cbb4fe325aae732d991f3dee4fafb2a421aef267d5bbf35b9"
+    }
+   },
+   "duree_sec": 68.61,
+   "tonalite": "Ré majeur"
   }
  ],
- "version": 6
+ "version": 7
 }
