@@ -1,6 +1,6 @@
 {
- "version_contenu": 7,
- "genere_le": "2026-12-19T21:02:04+00:00",
+ "version_contenu": 8,
+ "genere_le": "2026-12-23T12:19:43+01:00",
  "pieces": [
   {
    "id": "nocturne-re-mineur",
@@ -599,7 +599,33 @@
    },
    "duree_sec": 68.61,
    "tonalite": "Ré majeur"
+  },
+  {
+   "id": "la-maison-s-eclaire",
+   "titre": "La maison s'éclaire",
+   "famille": "Orchestral",
+   "description": "Piano et cordes en sections — une fenêtre s'allume, puis une autre, la maison se remplit",
+   "version": 1,
+   "fichiers": {
+    "mp3": {
+     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v8/la-maison-s-eclaire.mp3",
+     "taille": 4177546,
+     "sha256": "59aaafc076c75c3cba728905957c403df632a86767fbe638599227a2c629089e"
+    },
+    "midi": {
+     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v8/la-maison-s-eclaire.mid",
+     "taille": 7132,
+     "sha256": "7c2370109468c6663a06aff0e3c3327817a58e4188135162e570c2a4ae379829"
+    },
+    "notes": {
+     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v8/la-maison-s-eclaire-notes.json",
+     "taille": 14143,
+     "sha256": "b952c10e42c7b4a2929760c2755d5c10692a6e5575c73ea4bc2f228567239790"
+    }
+   },
+   "duree_sec": 104.37,
+   "tonalite": "Sol majeur"
   }
  ],
- "version": 7
+ "version": 8
 }
