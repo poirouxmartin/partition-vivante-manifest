@@ -1,6 +1,6 @@
 {
- "version_contenu": 8,
- "genere_le": "2026-12-23T12:19:43+01:00",
+ "version_contenu": 9,
+ "genere_le": "2026-12-24T12:22:29+01:00",
  "pieces": [
   {
    "id": "nocturne-re-mineur",
@@ -625,7 +625,33 @@
    },
    "duree_sec": 104.37,
    "tonalite": "Sol majeur"
+  },
+  {
+   "id": "on-frappe-a-la-porte",
+   "titre": "On frappe à la porte",
+   "famille": "Orchestral",
+   "description": "Clarinette, harpe, basson, altos et cloches à main — le soir du 24, la porte s'ouvre",
+   "version": 1,
+   "fichiers": {
+    "mp3": {
+     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v9/on-frappe-a-la-porte.mp3",
+     "taille": 3859897,
+     "sha256": "b5a9678d2cabc0d0b49f753d441dac96acb6d98104722d55a06ff9203fc4cb94"
+    },
+    "midi": {
+     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v9/on-frappe-a-la-porte.mid",
+     "taille": 6040,
+     "sha256": "c70ff129b457d466d9140368103155903103177f0af89ab3b7fd903f08fb8f02"
+    },
+    "notes": {
+     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v9/on-frappe-a-la-porte-notes.json",
+     "taille": 10687,
+     "sha256": "1f8f532e76e6430fe4c936e710308499583d757d25cc4e3f5860eff435e49961"
+    }
+   },
+   "duree_sec": 96.43,
+   "tonalite": "Fa majeur"
   }
  ],
- "version": 8
+ "version": 9
 }
