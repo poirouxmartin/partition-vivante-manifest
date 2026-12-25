@@ -1,6 +1,6 @@
 {
- "version_contenu": 9,
- "genere_le": "2026-12-24T12:22:29+01:00",
+ "version_contenu": 10,
+ "genere_le": "2026-12-25T12:18:18+01:00",
  "pieces": [
   {
    "id": "nocturne-re-mineur",
@@ -651,7 +651,33 @@
    },
    "duree_sec": 96.43,
    "tonalite": "Fa majeur"
+  },
+  {
+   "id": "le-matin-de-noel",
+   "titre": "Le matin de Noël",
+   "famille": "Orchestral",
+   "description": "Cor, piano, harpe, violons et cloches à main — le matin du 25, la lumière entre",
+   "version": 1,
+   "fichiers": {
+    "mp3": {
+     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v10/le-matin-de-noel.mp3",
+     "taille": 2862019,
+     "sha256": "4b164d1669f3d01bf5b74553ab8a44303583711c3c6d768edbc404f46e0b8290"
+    },
+    "midi": {
+     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v10/le-matin-de-noel.mid",
+     "taille": 6459,
+     "sha256": "ed00f022ebeab534eda16a4a108f58d48154fa5724669f70bd58e07210d72904"
+    },
+    "notes": {
+     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v10/le-matin-de-noel-notes.json",
+     "taille": 13053,
+     "sha256": "99264e12d42c60a8ba22c5675e4f2ac7d7d0f354f3a7bbb5aa63fc27e4dbb5a8"
+    }
+   },
+   "duree_sec": 71.48,
+   "tonalite": "Sol majeur"
   }
  ],
- "version": 9
+ "version": 10
 }
