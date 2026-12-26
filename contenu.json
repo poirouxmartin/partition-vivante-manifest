@@ -1,6 +1,6 @@
 {
- "version_contenu": 10,
- "genere_le": "2026-12-25T12:18:18+01:00",
+ "version_contenu": 11,
+ "genere_le": "2026-12-26T12:30:27+01:00",
  "pieces": [
   {
    "id": "nocturne-re-mineur",
@@ -677,7 +677,33 @@
    },
    "duree_sec": 71.48,
    "tonalite": "Sol majeur"
+  },
+  {
+   "id": "la-promenade-du-lendemain",
+   "titre": "La promenade du lendemain",
+   "famille": "Orchestral",
+   "description": "Hautbois, guitare nylon, violoncelles, altos et cloches à main — la promenade du 26",
+   "version": 1,
+   "fichiers": {
+    "mp3": {
+     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v11/la-promenade-du-lendemain.mp3",
+     "taille": 3651962,
+     "sha256": "c8e850fec7d3d4557bf2bc9159c1682862782b56ea4f1d3c09a6bce1fa2f7fb4"
+    },
+    "midi": {
+     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v11/la-promenade-du-lendemain.mid",
+     "taille": 5353,
+     "sha256": "f8be5e5c0b0ef07cf40b34ef0d3db8a19d26ce79aa117f11b69efc1bf3092b80"
+    },
+    "notes": {
+     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v11/la-promenade-du-lendemain-notes.json",
+     "taille": 8735,
+     "sha256": "7fb2db4bb094245d52ab7b9b65624f2fd9cd92237595bbb40092fc74335e4923"
+    }
+   },
+   "duree_sec": 91.24,
+   "tonalite": "La majeur"
   }
  ],
- "version": 10
+ "version": 11
 }
