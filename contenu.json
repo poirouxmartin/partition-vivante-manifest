@@ -1,6 +1,6 @@
 {
- "version_contenu": 11,
- "genere_le": "2026-12-26T12:30:27+01:00",
+ "version_contenu": 12,
+ "genere_le": "2026-12-27T12:42:15+01:00",
  "pieces": [
   {
    "id": "nocturne-re-mineur",
@@ -370,26 +370,26 @@
    "id": "berceuse-premiere-neige",
    "titre": "« Berceuse de la première neige »",
    "famille": "Orchestral",
-   "description": "Boîte à musique, harpe, altos et violoncelles — berceuse en 3/4, la neige tombe sans bruit — Ré majeur",
-   "version": 2,
+   "description": "Glockenspiel et cloches à main, harpe, altos et violoncelles — berceuse en 3/4, la neige tombe sans bruit — Ré majeur",
+   "version": 3,
    "fichiers": {
     "mp3": {
-     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v2/berceuse-premiere-neige.mp3",
-     "taille": 3834819,
-     "sha256": "fed5d7e5740e4b295845d3ece60e5af7c096124d22cfb6ba3518a018e6209143"
+     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v12/berceuse-premiere-neige.mp3",
+     "taille": 3846313,
+     "sha256": "d73f234f2815dd432fca73ba435bdb5ccc88b8555062a2025a43841e3ffb9806"
     },
     "midi": {
-     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v2/berceuse-premiere-neige.mid",
+     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v12/berceuse-premiere-neige.mid",
      "taille": 4900,
      "sha256": "46d678ea3a79d87a4491bed2d6f65c370c92cf3d0c951761f6d01f4d23252a78"
     },
     "notes": {
-     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v2/berceuse-premiere-neige-notes.json",
-     "taille": 8194,
-     "sha256": "0f075ac5027b5549af019c5cae83e2f646dc1a4bcfd7a38b47216b8cddee5fa1"
+     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v12/berceuse-premiere-neige-notes.json",
+     "taille": 8195,
+     "sha256": "5f776b607c44e3152aeee22ba6aebe7675f414aececdf0b212f2fd169ceaadba"
     }
    },
-   "duree_sec": 95.8,
+   "duree_sec": 96.09,
    "tonalite": "Ré majeur"
   },
   {
@@ -705,5 +705,5 @@
    "tonalite": "La majeur"
   }
  ],
- "version": 11
+ "version": 12
 }
