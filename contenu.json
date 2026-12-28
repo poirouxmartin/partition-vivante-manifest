@@ -1,6 +1,6 @@
 {
- "version_contenu": 12,
- "genere_le": "2026-12-27T12:42:15+01:00",
+ "version_contenu": 13,
+ "genere_le": "2026-12-28T12:19:10+01:00",
  "pieces": [
   {
    "id": "nocturne-re-mineur",
@@ -703,7 +703,33 @@
    },
    "duree_sec": 91.24,
    "tonalite": "La majeur"
+  },
+  {
+   "id": "entre-les-fetes",
+   "titre": "Entre les fêtes",
+   "famille": "Orchestral",
+   "description": "Quatuor à cordes — les jours suspendus entre Noël et le Nouvel An — Si mineur",
+   "version": 1,
+   "fichiers": {
+    "mp3": {
+     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v13/entre-les-fetes.mp3",
+     "taille": 3856762,
+     "sha256": "3427e0eb92a081b4c6b4fee18f24d2e476e47a9f2a11cf5b8782192a845202c1"
+    },
+    "midi": {
+     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v13/entre-les-fetes.mid",
+     "taille": 5203,
+     "sha256": "56f4a9dd3a5d236d2ea9d583b652d1f2e62a6525a8195bcd78a2f4df56d6362a"
+    },
+    "notes": {
+     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v13/entre-les-fetes-notes.json",
+     "taille": 8135,
+     "sha256": "aba8cee15a628e6ceac18e2d3a5f41317f25ec902172c30c3398be4cdc376d4c"
+    }
+   },
+   "duree_sec": 96.36,
+   "tonalite": "Si mineur"
   }
  ],
- "version": 12
+ "version": 13
 }
