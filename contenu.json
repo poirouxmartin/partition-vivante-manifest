@@ -1,6 +1,6 @@
 {
- "version_contenu": 13,
- "genere_le": "2026-12-28T12:19:10+01:00",
+ "version_contenu": 14,
+ "genere_le": "2026-12-29T12:34:29+01:00",
  "pieces": [
   {
    "id": "nocturne-re-mineur",
@@ -729,7 +729,33 @@
    },
    "duree_sec": 96.36,
    "tonalite": "Si mineur"
+  },
+  {
+   "id": "l-avant-veille",
+   "titre": "L'avant-veille",
+   "famille": "Orchestral",
+   "description": "Quintette à vent — le 29 décembre, on prépare la table, le thème passe de pupitre en pupitre — Si bémol majeur",
+   "version": 1,
+   "fichiers": {
+    "mp3": {
+     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v14/l-avant-veille.mp3",
+     "taille": 3034427,
+     "sha256": "d2e5e4521705ac9932ff8126e4a60920fe59f8ab4c299b03b8db8b8b8f3c1461"
+    },
+    "midi": {
+     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v14/l-avant-veille.mid",
+     "taille": 6474,
+     "sha256": "ba5334014ab93096cd1ea27b70b6702121986fe1fd2f78dd65688aa3601a2985"
+    },
+    "notes": {
+     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v14/l-avant-veille-notes.json",
+     "taille": 11242,
+     "sha256": "b291d8c1b742a42df50522394b45a2b2eef63562199afc83065341f16e6b5ec0"
+    }
+   },
+   "duree_sec": 75.79,
+   "tonalite": "Si bémol majeur"
   }
  ],
- "version": 13
+ "version": 14
 }
