@@ -1,6 +1,6 @@
 {
- "version_contenu": 14,
- "genere_le": "2026-12-29T12:34:29+01:00",
+ "version_contenu": 15,
+ "genere_le": "2026-12-30T12:23:49+01:00",
  "pieces": [
   {
    "id": "nocturne-re-mineur",
@@ -755,7 +755,33 @@
    },
    "duree_sec": 75.79,
    "tonalite": "Si bémol majeur"
+  },
+  {
+   "id": "la-veille-du-reveillon",
+   "titre": "La veille du réveillon",
+   "famille": "Orchestral",
+   "description": "Trio avec piano — le 30 décembre au soir, le thème passe du violon au violoncelle — Do majeur",
+   "version": 1,
+   "fichiers": {
+    "mp3": {
+     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v15/la-veille-du-reveillon.mp3",
+     "taille": 3787799,
+     "sha256": "7f6c9e3492421cb3c482c8ed52f5beab3f057604baa0797273fcc8e435ece380"
+    },
+    "midi": {
+     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v15/la-veille-du-reveillon.mid",
+     "taille": 5767,
+     "sha256": "21af1fee01b371313df5685617b0bdd71fd3a7be7dc5943fee2b31cb068a94e7"
+    },
+    "notes": {
+     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v15/la-veille-du-reveillon-notes.json",
+     "taille": 9691,
+     "sha256": "81dbfb39a224da04ae1bd4d9c26f1c683a64c1def4e3ca924fbf0c36f07e580f"
+    }
+   },
+   "duree_sec": 94.62,
+   "tonalite": "Do majeur"
   }
  ],
- "version": 14
+ "version": 15
 }
