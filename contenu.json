@@ -1,6 +1,6 @@
 {
- "version_contenu": 15,
- "genere_le": "2026-12-30T12:23:49+01:00",
+ "version_contenu": 16,
+ "genere_le": "2026-12-31T12:28:18+01:00",
  "pieces": [
   {
    "id": "nocturne-re-mineur",
@@ -781,7 +781,33 @@
    },
    "duree_sec": 94.62,
    "tonalite": "Do majeur"
+  },
+  {
+   "id": "les-douze-coups",
+   "titre": "Les douze coups",
+   "famille": "Orchestral",
+   "description": "Quintette avec piano et cloches — le soir du réveillon, les douze coups de minuit — Ré majeur",
+   "version": 1,
+   "fichiers": {
+    "mp3": {
+     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v16/les-douze-coups.mp3",
+     "taille": 4050068,
+     "sha256": "f20ee0a16400515ce0533153260a6dbe3abb22d384a13c4ca6ac1d6aade01fce"
+    },
+    "midi": {
+     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v16/les-douze-coups.mid",
+     "taille": 9506,
+     "sha256": "cdaccdc5a8b9f7def2678642b1cebf1bb82b1007882fe07a65fa7bddbc5a4a94"
+    },
+    "notes": {
+     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v16/les-douze-coups-notes.json",
+     "taille": 18401,
+     "sha256": "c44cae2be651483fe7970990036e0a0505bc8d83cc7e70b40b26b051e715a96c"
+    }
+   },
+   "duree_sec": 101.18,
+   "tonalite": "Ré majeur"
   }
  ],
- "version": 15
+ "version": 16
 }
