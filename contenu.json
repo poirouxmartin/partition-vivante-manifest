@@ -1,6 +1,6 @@
 {
- "version_contenu": 16,
- "genere_le": "2026-12-31T12:28:18+01:00",
+ "version_contenu": 17,
+ "genere_le": "2027-01-01T12:20:17+01:00",
  "pieces": [
   {
    "id": "nocturne-re-mineur",
@@ -807,7 +807,33 @@
    },
    "duree_sec": 101.18,
    "tonalite": "Ré majeur"
+  },
+  {
+   "id": "premier-matin",
+   "titre": "Premier matin",
+   "famille": "Orchestral",
+   "description": "Chœur mixte et harpe — l'aube du premier jour de l'année — La majeur",
+   "version": 1,
+   "fichiers": {
+    "mp3": {
+     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v17/premier-matin.mp3",
+     "taille": 4242329,
+     "sha256": "3c15b6e138242bd381ea788afa9188961777ea26e362830c1ffb910406d53235"
+    },
+    "midi": {
+     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v17/premier-matin.mid",
+     "taille": 7881,
+     "sha256": "e4587b3c097ff7c712f035fc53b86ae11a413a8ed8d04c7d0e3b7f23b112d219"
+    },
+    "notes": {
+     "url": "https://github.com/poirouxmartin/partition-vivante-manifest/releases/download/contenu-v17/premier-matin-notes.json",
+     "taille": 13959,
+     "sha256": "6f19ea10f1b1af482bb4496cc11162c284d915e43afa9a4ecd708a5ddc5087e7"
+    }
+   },
+   "duree_sec": 105.99,
+   "tonalite": "La majeur"
   }
  ],
- "version": 16
+ "version": 17
 }
